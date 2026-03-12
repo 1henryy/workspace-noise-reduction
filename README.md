@@ -2,24 +2,51 @@
 
 ## Concept Sketches
 
-| | |
-|---|---|
-| ![Design Final](concept-sketches/design_final_1.png) | ![Design Final](concept-sketches/design_final_2.jpg) |
-| **Design Final** | **Design Final** |
-| ![Design 2](concept-sketches/design_2.jpg) | ![Design 3](concept-sketches/design_3.jpg) |
-| **Design 2** | **Design 3** |
+<table>
+  <tr>
+    <td><img src="concept-sketches/design_final_1.png" width="400"></td>
+    <td><img src="concept-sketches/design_final_2.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><b>Design Final</b></td>
+    <td><b>Design Final</b></td>
+  </tr>
+  <tr>
+    <td><img src="concept-sketches/design_2.jpg" width="400"></td>
+    <td><img src="concept-sketches/design_3.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><b>Design 2</b></td>
+    <td><b>Design 3</b></td>
+  </tr>
+</table>
 
 ## Floor Plans
 
-| | |
-|---|---|
-| ![Whole Floor Plan](floor-plans/floor_plan_whole.jpg) | ![Floor Plan 1](floor-plans/floor_plan_1.jpg) |
-| ![Floor Plan 2](floor-plans/floor_plan_2.jpg) | ![Floor Plan 3](floor-plans/floor_plan_3.jpg) |
-| ![Floor Plan 4](floor-plans/floor_plan_4.jpg) | |
+<table>
+  <tr>
+    <td><img src="floor-plans/floor_plan_whole.jpg" width="400"></td>
+    <td><img src="floor-plans/floor_plan_1.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="floor-plans/floor_plan_2.jpg" width="400"></td>
+    <td><img src="floor-plans/floor_plan_3.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="floor-plans/floor_plan_4.jpg" width="400"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## 3D Models
 
-| | |
-|---|---|
-| ![Wave-Pattern Foam](3d-models/wave_pattern_foam.jpg) | ![Retractable Canopy](3d-models/retractable.png) |
-| **Wave-pattern foam** | **Retractable canopy** |
+<table>
+  <tr>
+    <td><img src="3d-models/wave_pattern_foam.jpg" width="400"></td>
+    <td><img src="3d-models/retractable.png" width="400"></td>
+  </tr>
+  <tr>
+    <td><b>Wave-pattern foam</b></td>
+    <td><b>Retractable canopy</b></td>
+  </tr>
+</table>
