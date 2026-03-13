@@ -29,8 +29,8 @@
     <td><img src="floor-plans/floor_plan_1.jpg" width="400"></td>
   </tr>
   <tr>
-    <td><img src="floor-plans/floor_plan_2.jpg" width="400"></td>
-    <td><img src="floor-plans/floor_plan_3.jpg" width="400"></td>
+    <td><img src="floor-plans/floor_plan_2.jpg" width="400" height="350"></td>
+    <td><img src="floor-plans/floor_plan_3.jpg" width="400" height="350"></td>
   </tr>
   <tr>
     <td><img src="floor-plans/floor_plan_4.jpg" width="400"></td>
