@@ -42,11 +42,11 @@
 
 <table>
   <tr>
-    <td><img src="3d-models/wave_pattern_foam.jpg" width="400"></td>
-    <td><img src="3d-models/retractable.png" width="400"></td>
+    <td><img src="3d-models/wave_pattern_foam_panel.jpg" width="400"></td>
+    <td><img src="3d-models/retractable_barrier.png" width="400"></td>
   </tr>
   <tr>
-    <td><b>Wave-pattern foam</b></td>
-    <td><b>Retractable canopy</b></td>
+    <td><b>Wave-pattern foam panel</b></td>
+    <td><b>Retractable barrier</b></td>
   </tr>
 </table>
