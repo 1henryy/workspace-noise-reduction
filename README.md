@@ -47,6 +47,6 @@
   </tr>
   <tr>
     <td><b>Wave-pattern foam panel</b></td>
-    <td><b>Retractable barrier</b></td>
+    <td><b>Retractable noise barrier</b></td>
   </tr>
 </table>
